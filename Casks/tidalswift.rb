@@ -1,6 +1,6 @@
 cask "tidalswift" do
-  version "1.2.0-72"
-  sha256 "7ddf00440e7f1fe6df4e130948d2e6d87cfc10df09773b2f1441963221b98664"
+  version "1.3.0-73"
+  sha256 "2f4c06a5f1065bc1c4c7de792d38baf0bffd00cc82df308fe90493d982a9f82b"
 
   url "https://github.com/melgu/TidalSwift/releases/download/#{version}/TidalSwift.zip"
   name "TidalSwift"
