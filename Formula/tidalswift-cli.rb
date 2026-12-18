@@ -5,18 +5,18 @@ class TidalswiftCli < Formula
 
   # brew style allows url and sha256 in conditionals, but not in on_macos and on_linux
   if OS.mac?
-    url "https://github.com/melgu/TidalSwiftCLI/releases/download/1.5.0/tidal-1.5.0-macos.tar.gz"
-    sha256 "fbbc7fc8706547fc5f121df17da2dc3f4a6da252b6d0cb5109c31541c474d75a"
+    url "https://github.com/melgu/TidalSwiftCLI/releases/download/1.6.0/tidal-1.6.0-macos.tar.gz"
+    sha256 "4b51091338d363bedb3856207737836d8e1d5c8af911e1c43509ab74c7fa1b24"
   elsif Hardware::CPU.intel?
-    url "https://github.com/melgu/TidalSwiftCLI/releases/download/1.5.0/tidal-1.5.0-linux-x86_64.tar.gz"
-    sha256 "0839fd6a15f3a09dd36803c53193cf64339712fa0b2e43d2143d9d5a873f5f94"
+    url "https://github.com/melgu/TidalSwiftCLI/releases/download/1.6.0/tidal-1.6.0-linux-x86_64.tar.gz"
+    sha256 "f021c82a491eeda4e14816233e4340d63e7a254916bccdc77e290b5e7a56f87c"
   else
-    url "https://github.com/melgu/TidalSwiftCLI/releases/download/1.5.0/tidal-1.5.0-linux-aarch64.tar.gz"
-    sha256 "40d9280fa816ef63868f286d6afb28e336cbf091dda40a1d50097ce1d3d75479"
+    url "https://github.com/melgu/TidalSwiftCLI/releases/download/1.6.0/tidal-1.6.0-linux-aarch64.tar.gz"
+    sha256 "6d24df183bf1680eb71f63da66b6f1c728b56a5901380d90b7ba6aa58c10a6f9"
   end
 
   on_macos do
-    depends_on macos: :sonoma
+    depends_on macos: :sequoia
   end
 
   def install
